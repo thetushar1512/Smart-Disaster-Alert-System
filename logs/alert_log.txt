@@ -1,0 +1,24 @@
+[2026-04-24 20:43:32] ALERT
+  Type    : FLOOD
+  Severity: CRITICAL
+  Prob    : 88.89%
+  Message : CRITICAL risk for FLOOD (confidence: 88.9%). EXTREME RISK. Evacuate and contact authorities.
+
+[2026-04-24 20:43:32] ALERT
+  Type    : EARTHQUAKE
+  Severity: LOW
+  Prob    : 21.43%
+  Message : LOW risk for EARTHQUAKE (confidence: 21.4%). Early indicators detected. Stay informed.
+
+[2026-04-24 20:43:32] ALERT
+  Type    : HEATWAVE
+  Severity: LOW
+  Prob    : 35.00%
+  Message : LOW risk for HEATWAVE (confidence: 35.0%). Early indicators detected. Stay informed.
+
+[2026-04-24 20:43:32] ALERT
+  Type    : STORM
+  Severity: MODERATE
+  Prob    : 49.00%
+  Message : MODERATE risk for STORM (confidence: 49.0%). Conditions are developing. Prepare precautions.
+

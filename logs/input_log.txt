@@ -1,0 +1,8 @@
+[2026-04-24 20:43:32] INPUT RECEIVED
+  Reading: [Serial=1 | Temp=15.0°C | Rain=250.0mm | Seismic=3.20 | Humid=99.0% | Wind=45.0km/h]
+  Computed Probabilities:
+    FLOOD        : 88.89%
+    EARTHQUAKE   : 21.43%
+    HEATWAVE     : 35.00%
+    STORM        : 49.00%
+
